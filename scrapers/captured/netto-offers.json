@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "brand": "Red Bull",
+    "supermarket": "Netto Marken-Discount",
+    "title": "Energy Drink",
+    "description": "taurin- & koffeinhaltig, versch. Sorten, Ab 4 Dosen (4.20 / l), Ab 6 Dosen (3.92 / l), *Ab 3 Dosen bleibt der Einzelpreis gleich 0,355 Liter zzgl. 0.25 Pfand",
+    "productBrand": "Red Bull",
+    "price": "1,59 €",
+    "priceNumber": 1.59,
+    "oldPrice": "1,99 €",
+    "pricePerBaseUnit": "(4.48 / l)",
+    "validFrom": "2026-11-29T23:00:00.000+0000",
+    "validTo": "2026-12-05T19:00:00.000+0000",
+    "imageUrl": "https://content-media.bonial.biz/595fab8e-0270-40e2-bd6e-bbf9253ddfbd/10f56e13-60fb-40d2-af7f-76dca1e2edfb.jpg?impolicy=SEO-offer-normal",
+    "sourcePage": 3,
+    "sourceUrl": "https://www.kaufda.de/Netto-Marken-Discount/Sortiment/Energydrink",
+    "scrapedAt": "2026-11-30T16:22:47.439Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Netto Marken-Discount",
+    "title": "Energy Drink",
+    "description": "taurin- &\nkoffeinhaltig,\nversch. Sorten\n0,355 Liter\nzzgl. Pfand 0.25\nje Dose",
+    "productBrand": "Red Bull",
+    "price": "1,39 €",
+    "priceNumber": 1.39,
+    "oldPrice": null,
+    "pricePerBaseUnit": "(3.92 / l)",
+    "validFrom": "2026-11-29T23:00:00.000+0000",
+    "validTo": "2026-12-05T19:00:00.000+0000",
+    "imageUrl": "https://content-media.bonial.biz/4a5f87f6-efb3-423e-82aa-6c1ed77e384d/2aad83fc-c136-4678-914c-7c7f78303b7c.jpg?impolicy=SEO-offer-normal",
+    "sourcePage": 3,
+    "sourceUrl": "https://www.kaufda.de/Netto-Marken-Discount/Sortiment/Energydrink",
+    "scrapedAt": "2026-11-30T16:22:47.439Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Netto Marken-Discount",
+    "title": "Energy Drink",
+    "description": "taurin- & koffeinhaltig, versch. Sorten 0.355 Liter zzgl. 0.25 Pfand",
+    "productBrand": "Red Bull",
+    "price": "1,39 €",
+    "priceNumber": 1.39,
+    "oldPrice": "1,99 €",
+    "pricePerBaseUnit": "(3.92 / l)",
+    "validFrom": "2026-11-29T23:00:00.000+0000",
+    "validTo": "2026-12-05T19:00:00.000+0000",
+    "imageUrl": "https://content-media.bonial.biz/54f195c5-732c-4e15-945d-79b53f33dff4/432cbc7e-d68f-403b-a47e-46f81c7f884d.jpg?impolicy=SEO-offer-normal",
+    "sourcePage": 1,
+    "sourceUrl": "https://www.kaufda.de/Netto-Marken-Discount/Sortiment/Energydrink",
+    "scrapedAt": "2026-11-30T16:22:47.439Z"
+  }
+]

@@ -4,18 +4,18 @@
     "supermarket": "Lidl",
     "title": "Energy Drink",
     "productBrand": "Red Bull",
-    "description": "Versch. Sorten. Taurinund koffeinhaltig.  Je 6x 0,25 l zzgl. 1.50 Pfand",
-    "price": "5,29 €",
-    "priceNumber": 5.29,
-    "referencePrice": 3.53,
+    "description": "Versch. Sorten. Taurin- und koffeinhaltig. Je 0,25 l zzgl. 0.25 Pfand",
+    "price": "0,99 €",
+    "priceNumber": 0.99,
+    "referencePrice": 3.96,
     "unit": "Liter",
-    "quantity": 6,
-    "validFrom": "2026-11-29T23:00:00Z",
-    "validTo": "2026-12-05T22:59:59Z",
-    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/25880857/images/default/0/medium.webp",
-    "offerId": 25880857,
-    "sourceUrl": "https://www.marktguru.de/offers/25880857",
-    "scrapedAt": "2026-11-30T16:22:44.927Z"
+    "quantity": 1,
+    "validFrom": "2026-12-13T23:00:00Z",
+    "validTo": "2026-12-19T22:59:59Z",
+    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/26076548/images/default/0/medium.webp",
+    "offerId": 26076548,
+    "sourceUrl": "https://www.marktguru.de/offers/26076548",
+    "scrapedAt": "2026-12-07T16:34:52.251Z"
   },
   {
     "brand": "Monster",
@@ -33,6 +33,6 @@
     "imageUrl": "https://cdn.marktguru.de/api/v1/offers/25978182/images/default/0/medium.webp",
     "offerId": 25978182,
     "sourceUrl": "https://www.marktguru.de/offers/25978182",
-    "scrapedAt": "2026-11-30T16:22:44.928Z"
+    "scrapedAt": "2026-12-07T16:34:52.251Z"
   }
 ]

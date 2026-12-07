@@ -1,26 +1,26 @@
 [
   {
-    "brand": "Red Bull",
+    "brand": "Monster",
     "supermarket": "Aldi Nord",
-    "title": "Energydrink Classic",
-    "price": "3,39 €",
-    "priceNumber": 3.39,
-    "salesUnit": "4x250-ml-Dose",
-    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1001470_49_2026_redbullenergydrink4x250ml_01_on?bfc=on&wid=1440&fmt=webp-alpha",
-    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-classic-1001470.html",
+    "title": "Energydrink",
+    "price": "7,99 €",
+    "priceNumber": 7.99,
+    "salesUnit": "10x0,5-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1009476_50_2026_monsterenergy10erpack_0210er_on_comp_181126_134744?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-1009476.html",
     "sourceUrl": "https://www.aldi-nord.de/angebote.html",
-    "scrapedAt": "2026-11-30T16:21:08.905Z"
+    "scrapedAt": "2026-12-07T16:32:50.257Z"
   },
   {
-    "brand": "Red Bull",
+    "brand": "Monster",
     "supermarket": "Aldi Nord",
-    "title": "Energydrink Sugarfree",
-    "price": "3,39 €",
-    "priceNumber": 3.39,
-    "salesUnit": "4x250-ml-Dose",
-    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1036274_49_2026_redbullsugarfree_01_on?bfc=on&wid=1440&fmt=webp-alpha",
-    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-sugarfree-1036274.html",
+    "title": "Hot Wheels City-Stunt-Garage / Monster-Trucks",
+    "price": "19,99 €",
+    "priceNumber": 19.99,
+    "salesUnit": "Stück",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1042849_50_2026_hot_wheels_hot_wheels_monster_trucks_crocodile_crash_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/hot-wheels-city-stunt-garage-monster-trucks-1042849.html",
     "sourceUrl": "https://www.aldi-nord.de/angebote.html",
-    "scrapedAt": "2026-11-30T16:21:08.905Z"
+    "scrapedAt": "2026-12-07T16:32:50.257Z"
   }
 ]

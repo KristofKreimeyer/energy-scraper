@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "brand": "Gönnergy",
+    "supermarket": "Rewe",
+    "title": "Gönrgy Energy Drink",
+    "offerId": "rewe-2026/50-9520737",
+    "validFrom": "2026-12-06T23:00:00.000Z",
+    "validTo": "2026-12-13T22:59:00.000Z",
+    "price": null,
+    "priceLabel": null,
+    "pricePerLiter": "1.98",
+    "details": "versch. Sorten, koffeinhaltig , je 0,5-l-Dose , (1 l = 1,98 €) , zzgl. 0,25 € Pfand",
+    "loyaltyBonus": null,
+    "imageUrl": "https://img.rewe-static.de/Rewe50_2026/9520737/52153708-14_digital-image.png?impolicy=s-offers&imwidth=200",
+    "sourceUrl": "https://www.rewe.de/angebote/nationale-angebote/alkoholfreie-getraenke/",
+    "scrapedAt": "2026-12-07T16:35:15.442Z"
+  },
+  {
+    "brand": "Monster",
+    "supermarket": "Rewe",
+    "title": "Monster Energy Drink",
+    "offerId": "rewe-2026/50-1024770",
+    "validFrom": "2026-12-06T23:00:00.000Z",
+    "validTo": "2026-12-13T22:59:00.000Z",
+    "price": "0,89 €",
+    "priceLabel": "Aktion",
+    "pricePerLiter": "1.78",
+    "details": "versch. Sorten, koffeinhaltig , je 0,5-l-Dose , (1 l = 1,78 €) , zzgl. 0,25 € Pfand",
+    "loyaltyBonus": "0,10 €",
+    "imageUrl": "https://img.rewe-static.de/REWE_Center_HZ50_2026/1024770/8224380-89_digital-image.png?impolicy=s-offers&imwidth=200",
+    "sourceUrl": "https://www.rewe.de/angebote/nationale-angebote/alkoholfreie-getraenke/",
+    "scrapedAt": "2026-12-07T16:35:15.443Z"
+  }
+]

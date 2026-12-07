@@ -1,38 +1,20 @@
 [
   {
-    "brand": "Gönnergy",
+    "brand": "Monster",
     "supermarket": "Kaufland",
-    "title": "Energy Drink by Montana-Black",
-    "productBrand": "Gönrgy",
-    "description": "versch. Sorten, mit und ohne Zucker, taurinund koffeinhaltig (+ 0.25 Pfand) je 0,5-l-Dose",
-    "price": "1,29 €",
-    "priceNumber": 1.29,
-    "referencePrice": 2.58,
-    "unit": "Liter",
-    "quantity": 1,
-    "validFrom": "2026-11-29T23:00:00Z",
-    "validTo": "2026-12-05T18:00:59Z",
-    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/25975442/images/default/0/medium.webp",
-    "offerId": 25975442,
-    "sourceUrl": "https://www.marktguru.de/offers/25975442",
-    "scrapedAt": "2026-11-30T16:22:09.148Z"
-  },
-  {
-    "brand": "Rockstar",
-    "supermarket": "Kaufland",
-    "title": "Energy-Drink",
-    "productBrand": "Rockstar",
-    "description": "HINWEIS: MIT KAUFLAND CARD XTRA 0.75€  taurin- und koffeinhaltig, versch. Sorten (+ 0.25 Pfand) je 0,5-l-Dose",
+    "title": "Energy Drink",
+    "productBrand": "Monster Energy",
+    "description": "versch. Sorten, koffeinhaltig (+ 0.25 Pfand) je 0,5-l-Dose",
     "price": "0,88 €",
     "priceNumber": 0.88,
     "referencePrice": 1.76,
     "unit": "Liter",
     "quantity": 1,
-    "validFrom": "2026-12-02T23:00:00Z",
-    "validTo": "2026-12-05T18:00:59Z",
-    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/25972752/images/default/0/medium.webp",
-    "offerId": 25972752,
-    "sourceUrl": "https://www.marktguru.de/offers/25972752",
-    "scrapedAt": "2026-11-30T16:22:09.148Z"
+    "validFrom": "2026-12-06T23:00:00Z",
+    "validTo": "2026-12-12T18:00:59Z",
+    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/26069003/images/default/0/medium.webp",
+    "offerId": 26069003,
+    "sourceUrl": "https://www.marktguru.de/offers/26069003",
+    "scrapedAt": "2026-12-07T16:34:15.506Z"
   }
 ]

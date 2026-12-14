@@ -1,26 +1,86 @@
 [
   {
-    "brand": "Monster",
+    "brand": "Red Bull",
     "supermarket": "Aldi Nord",
     "title": "Energydrink",
-    "price": "7,99 €",
-    "priceNumber": 7.99,
-    "salesUnit": "10x0,5-L-Dose",
-    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1009476_50_2026_monsterenergy10erpack_0210er_on_comp_181126_134744?bfc=on&wid=1440&fmt=webp-alpha",
-    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-1009476.html",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1000083_51_2026_redbullenergydrinkedition_pistachioberries_on_comp_191126_092207?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-1000083.html",
     "sourceUrl": "https://www.aldi-nord.de/angebote.html",
-    "scrapedAt": "2026-12-07T16:32:50.257Z"
+    "scrapedAt": "2026-12-14T21:47:49.909Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Aldi Nord",
+    "title": "Energydrink Classic",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1004898_44_2026_redbullclassic_01_on_061026_181353?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-classic-10048980008.html",
+    "sourceUrl": "https://www.aldi-nord.de/angebote.html",
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Aldi Nord",
+    "title": "Energydrink Sugarfree",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1000521_22_2021_redbull_sugarfree_on1?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-sugarfree-10005210008.html",
+    "sourceUrl": "https://www.aldi-nord.de/angebote.html",
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Aldi Nord",
+    "title": "Energydrink White Edition",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1019280_17_2022_redbullwhite_fs_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-white-edition-10192800009.html",
+    "sourceUrl": "https://www.aldi-nord.de/angebote.html",
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Aldi Nord",
+    "title": "Energydrink Sea Blue Edition",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1026196_12_2025_redbulljuneberry_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-sea-blue-edition-10261960008.html",
+    "sourceUrl": "https://www.aldi-nord.de/angebote.html",
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
+  },
+  {
+    "brand": "Red Bull",
+    "supermarket": "Aldi Nord",
+    "title": "Energydrink White Peach",
+    "price": "0,75 €",
+    "priceNumber": 0.75,
+    "salesUnit": "0,25-L-Dose",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1045084_40_2026_red_bull_peach_edition_250ml_1_on?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/energydrink-white-peach-10450840003.html",
+    "sourceUrl": "https://www.aldi-nord.de/angebote.html",
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
   },
   {
     "brand": "Monster",
     "supermarket": "Aldi Nord",
-    "title": "Hot Wheels City-Stunt-Garage / Monster-Trucks",
-    "price": "19,99 €",
-    "priceNumber": 19.99,
-    "salesUnit": "Stück",
-    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1042849_50_2026_hot_wheels_hot_wheels_monster_trucks_crocodile_crash_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
-    "productUrl": "https://www.aldi-nord.de/produkt/hot-wheels-city-stunt-garage-monster-trucks-1042849.html",
+    "title": "Pommels / Monster Munch",
+    "price": "1,99 €",
+    "priceNumber": 1.99,
+    "salesUnit": "160-g-Beutel",
+    "imageUrl": "https://s7g10.scene7.com/is/image/aldinord/1012792_51_2026_lorenz_pommels_monster_munch_2_on_comp_241126_150209?bfc=on&wid=1440&fmt=webp-alpha",
+    "productUrl": "https://www.aldi-nord.de/produkt/pommels-monster-munch-1012792.html",
     "sourceUrl": "https://www.aldi-nord.de/angebote.html",
-    "scrapedAt": "2026-12-07T16:32:50.257Z"
+    "scrapedAt": "2026-12-14T21:47:49.910Z"
   }
 ]

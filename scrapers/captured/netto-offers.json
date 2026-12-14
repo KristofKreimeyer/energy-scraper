@@ -1,36 +1,19 @@
 [
   {
-    "brand": "Monster",
+    "brand": "Gönnergy",
     "supermarket": "Netto Marken-Discount",
     "title": "Energy Drink",
     "description": "taurin- & koffeinhaltig, versch. Sorten, auch ZERO ZUCKER 0,5 Liter zzgl. 0.25 Pfand",
-    "productBrand": "Monster",
-    "price": "0,99 €",
-    "priceNumber": 0.99,
-    "oldPrice": "1,59 €",
-    "pricePerBaseUnit": "(1.98 / l)",
-    "validFrom": "2026-12-06T23:00:00.000+0000",
-    "validTo": "2026-12-12T19:00:00.000+0000",
-    "imageUrl": "https://content-media.bonial.biz/8af40661-e7d9-4e07-b2cd-9b4895dfdcc4/main.jpg?impolicy=SEO-offer-normal",
-    "sourcePage": 33,
-    "sourceUrl": "https://www.kaufda.de/Netto-Marken-Discount/Sortiment/Energydrink",
-    "scrapedAt": "2026-12-07T16:34:54.426Z"
-  },
-  {
-    "brand": "Red Bull",
-    "supermarket": "Netto Marken-Discount",
-    "title": "Energy Drink",
-    "description": "taurin- & koffeinhaltig, versch. Sorten 0,25 Liter zzgl. 0.25 Pfand",
-    "productBrand": "Red Bull",
-    "price": "0,99 €",
-    "priceNumber": 0.99,
+    "productBrand": "Gönrgy",
+    "price": "1,11 €",
+    "priceNumber": 1.11,
     "oldPrice": "1,49 €",
-    "pricePerBaseUnit": "(3.96 / l)",
-    "validFrom": "2026-12-06T23:00:00.000+0000",
-    "validTo": "2026-12-12T19:00:00.000+0000",
-    "imageUrl": "https://content-media.bonial.biz/9704b570-55fc-4bb6-8026-0df3da252bbb/main.jpg?impolicy=SEO-offer-normal",
-    "sourcePage": 51,
+    "pricePerBaseUnit": "(2.22 / l)",
+    "validFrom": "2026-12-13T23:00:00.000+0000",
+    "validTo": "2026-12-19T19:00:00.000+0000",
+    "imageUrl": "https://content-media.bonial.biz/33196a86-78cf-4ded-bb0b-76347b4177b7/21ae21c4-1d53-4d54-ba3b-5070ec2f4499.jpg?impolicy=SEO-offer-normal",
+    "sourcePage": 35,
     "sourceUrl": "https://www.kaufda.de/Netto-Marken-Discount/Sortiment/Energydrink",
-    "scrapedAt": "2026-12-07T16:34:54.426Z"
+    "scrapedAt": "2026-12-14T21:50:27.840Z"
   }
 ]

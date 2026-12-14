@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "supermarket": "Penny",
+    "brand": "Red Bull",
+    "productBrand": "Red Bull",
+    "title": "Energy-Drink*",
+    "description": "je 250 ml",
+    "salesUnit": "je 250 ml",
+    "price": "0,99 €",
+    "priceNumber": 0.99,
+    "oldPrice": "1,49 €",
+    "pricePerLiter": 3.96,
+    "appPriceNumber": 0.85,
+    "appPerLiter": 3.4,
+    "validFrom": "2026-12-13T23:00:00.000Z",
+    "validTo": "2026-12-19T22:59:00.000Z",
+    "imageUrl": "https://cdn.penny.de/dam/jcr:c056845d-6c47-4172-b896-e66af113afc1/55748200.png?impolicy=penny&imwidth=200",
+    "sourceUrl": "https://www.penny.de/angebote/top-angebote/red-bull-energy-drink",
+    "offerId": "6bd02950-f37b-4216-a565-ac39fed096cb",
+    "scrapedAt": "2026-12-14T21:50:26.761Z"
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:35:15.530Z",
+  "updatedAt": "2026-12-14T21:50:49.231Z",
   "products": {
     "aldi nord|rockstar|energydrink original|0,5-l-dose": {
       "market": "Aldi Nord",
@@ -296,6 +296,12 @@
           "price": 0.99,
           "perUnit": 0.99,
           "perLiter": 3.96
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.85,
+          "perUnit": 0.85,
+          "perLiter": 3.4
         }
       ]
     },
@@ -538,6 +544,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },
@@ -576,6 +588,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },
@@ -614,6 +632,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },
@@ -666,6 +690,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },
@@ -713,6 +743,12 @@
         },
         {
           "date": "2026-10-26",
+          "price": 0.88,
+          "perUnit": 0.88,
+          "perLiter": 1.76
+        },
+        {
+          "date": "2026-12-14",
           "price": 0.88,
           "perUnit": 0.88,
           "perLiter": 1.76
@@ -825,6 +861,12 @@
         },
         {
           "date": "2026-12-07",
+          "price": 0.99,
+          "perUnit": 0.99,
+          "perLiter": 3.96
+        },
+        {
+          "date": "2026-12-14",
           "price": 0.99,
           "perUnit": 0.99,
           "perLiter": 3.96
@@ -968,6 +1010,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },
@@ -1074,6 +1122,12 @@
           "price": 1,
           "perUnit": 1,
           "perLiter": 2
+        },
+        {
+          "date": "2026-12-14",
+          "price": 1.11,
+          "perUnit": 1.11,
+          "perLiter": 2.22
         }
       ]
     },
@@ -1180,6 +1234,12 @@
           "price": 0.99,
           "perUnit": 0.99,
           "perLiter": 3.96
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.99,
+          "perUnit": 0.99,
+          "perLiter": 3.96
         }
       ]
     },
@@ -1252,6 +1312,12 @@
           "price": 0.89,
           "perUnit": 0.89,
           "perLiter": 3.56
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.75,
+          "perUnit": 0.75,
+          "perLiter": 3
         }
       ]
     },

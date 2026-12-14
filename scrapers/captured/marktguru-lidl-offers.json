@@ -15,24 +15,24 @@
     "imageUrl": "https://cdn.marktguru.de/api/v1/offers/26076548/images/default/0/medium.webp",
     "offerId": 26076548,
     "sourceUrl": "https://www.marktguru.de/offers/26076548",
-    "scrapedAt": "2026-12-07T16:34:52.251Z"
+    "scrapedAt": "2026-12-14T21:50:25.224Z"
   },
   {
-    "brand": "Monster",
+    "brand": "Rockstar",
     "supermarket": "Lidl",
-    "title": "Energy Drink",
-    "productBrand": "Monster Energy",
-    "description": "Versch. Sorten. Taurin- und koffeinhaltig. Je 500 ml zzgl. 0.25 Pfand",
-    "price": "0,75 €",
-    "priceNumber": 0.75,
-    "referencePrice": 1.5,
+    "title": "Energy-Drink",
+    "productBrand": "Rockstar",
+    "description": "Versch. Sorten. Taurin- und koffeinhaltig. Je 0,5 l zzgl. 0.25 Pfand",
+    "price": "0,88 €",
+    "priceNumber": 0.88,
+    "referencePrice": 1.76,
     "unit": "Liter",
     "quantity": 1,
-    "validFrom": "2026-12-09T23:00:00Z",
-    "validTo": "2026-12-12T22:59:59Z",
-    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/25978182/images/default/0/medium.webp",
-    "offerId": 25978182,
-    "sourceUrl": "https://www.marktguru.de/offers/25978182",
-    "scrapedAt": "2026-12-07T16:34:52.251Z"
+    "validFrom": "2026-12-20T23:00:00Z",
+    "validTo": "2026-12-24T22:59:59Z",
+    "imageUrl": "https://cdn.marktguru.de/api/v1/offers/26162708/images/default/0/medium.webp",
+    "offerId": 26162708,
+    "sourceUrl": "https://www.marktguru.de/offers/26162708",
+    "scrapedAt": "2026-12-14T21:50:25.226Z"
   }
 ]
